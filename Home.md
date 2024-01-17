@@ -1,3 +1,3 @@
 ## Getting Started
 - [[Dependencies]]
-- [[Cloning the Source Code]]
+- [[Interacting with the Source Code]]
