@@ -1,4 +1,4 @@
-## Dependencies
+## Development Dependencies
 Contributing to Skru requires that you have some development dependencies installed:
 - [git ^2.43](https://www.git-scm.com/downloads): version control.
 - [Node.js 20.11.0 LTS](https://nodejs.org/en): JavaScript runtime. I recommend downloading via [nvm](https://nodejs.org/en).
