@@ -13,4 +13,4 @@ If you're working on the canvas or any functions in our Rust `/core` directory, 
 This will eventually be re-compiled automatically, I'm working on it.
 
 ## Interacting with the Skrudriver Backend
-If you need any functionality from the Skrudriver API, you'll need to run a local instance of Skrudriver. To set up a local instance of the Skru client, see the [Skrudriver wiki](https://github.com/skrusenti/skrudriver).
+If you need any functionality from the Skrudriver API, you'll need to run a local instance of Skrudriver. To set up a local instance of the Skru client, see the [Skrudriver wiki](https://github.com/skrusenti/skrudriver/wiki).
