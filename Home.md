@@ -1,1 +1,2 @@
-Welcome to the skru wiki!
+## Getting Started
+- [[Cloning the Source Code]]
